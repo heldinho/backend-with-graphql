@@ -42,3 +42,4 @@ lerna-debug.log*
 # GraphQL generated files
 src/schema.gql
 
+._*
